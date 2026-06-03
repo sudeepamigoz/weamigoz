@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+ 
+<html class="no-js" lang="en">
+ 
+<head>
+
+
+
+    <!--- basic page needs
+     ================================================== -->
+     <meta charset="utf-8">
+     <title>weamigoz</title>
+     <meta name="description" content="">
+     <meta name="author" content="">
+
+
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <!-- mobile specific metas
+     ================================================== -->
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS
+     ================================================== -->
+
+     <link rel="stylesheet" href="css/main.css">
+
+    <!-- script
+     ================================================== -->
+     <script src="js/modernizr.js"></script>
+     <script src="js/pace.min.js"></script>
+
+    <!-- favicons
+     ================================================== -->
+     <link rel="apple-touch-icon" sizes="57x57" href="fav/apple-icon-57x57.png">
+     <link rel="apple-touch-icon" sizes="60x60" href="fav/apple-icon-60x60.png">
+     <link rel="apple-touch-icon" sizes="72x72" href="fav/apple-icon-72x72.png">
+     <link rel="apple-touch-icon" sizes="76x76" href="fav/apple-icon-76x76.png">
+     <link rel="apple-touch-icon" sizes="114x114" href="fav/apple-icon-114x114.png">
+     <link rel="apple-touch-icon" sizes="120x120" href="fav/apple-icon-120x120.png">
+     <link rel="apple-touch-icon" sizes="144x144" href="fav/apple-icon-144x144.png">
+     <link rel="apple-touch-icon" sizes="152x152" href="fav/apple-icon-152x152.png">
+     <link rel="apple-touch-icon" sizes="180x180" href="fav/apple-icon-180x180.png">
+     <link rel="icon" type="image/png" sizes="192x192"  href="fav/android-icon-192x192.png">
+     <link rel="icon" type="image/png" sizes="32x32" href="fav/favicon-32x32.png">
+     <link rel="icon" type="image/png" sizes="96x96" href="fav/favicon-96x96.png">
+     <link rel="icon" type="image/png" sizes="16x16" href="fav/favicon-16x16.png">
+     <link rel="manifest" href="fav/manifest.json">
+     <meta name="msapplication-TileColor" content="#ffffff">
+     <meta name="msapplication-TileImage" content="fav/ms-icon-144x144.png">
+     <meta name="theme-color" content="#ffffff">
+
+     <link href="https://fonts.googleapis.com/css2?family=Habibi&display=swap" rel="stylesheet">
+
+
+
+
+     <style type="text/css">
+
+      body {
+
+        overflow-y:hidden;
+        position: relative;
+
+      }
+
+
+
+      .home-content {
+        display: block;
+
+      }
+
+      .box {
+        margin-top: 93px;
+
+        text-align: center;
+      }
+
+      .box_head {
+        font-size: 60px;
+        margin-bottom: 0.4rem !important;
+
+      }
+
+      .box a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 29px;
+        font-family: 'Habibi', serif;
+      }
+
+
+      .box a:hover {
+        color: #39b54a;
+
+
+      }
+
+
+
+      .boxes  a img {
+        filter:  brightness(0) invert(1);
+        width: 100%;
+
+      }
+
+      .boxes   a img:hover {
+        filter: grayscale(0);
+        transform: rotate(-1deg) scale(1.2);
+      }
+
+      .am_logo {
+        width:  100%;
+      }
+
+ 
+
+
+
+
+         .ag_img {
+          height: 90px ;  
+          object-fit: contain;
+
+        }
+
+
+
+
+
+
+
+        @media only screen and (max-width: 991px){
+          #home {
+           min-height: 100vh;
+         }
+
+         .boxes  a img {
+          width: 95%;
+          margin-bottom: 28px;
+
+        }
+
+        .am_logo {
+          width: 80%;
+
+          margin-bottom: 12px;
+        }
+
+        .home-social-list {
+
+          display: inline;
+          position: relative;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          top: 0;
+        }
+
+        .home-social-list li {
+          padding-left: .4rem;
+          display: inline;
+          margin-left: 8px;
+        }
+
+        .box {
+          margin-top: 90px;
+
+        }
+
+        .box_head {
+
+          margin-bottom: 1.4rem !important;
+        }
+
+        .img_list li {
+
+         display: inline;
+         margin-bottom:  18px;
+       }
+
+
+
+
+
+     }
+
+
+
+
+
+
+   </style>
+
+   <style type="text/css">
+     .box{
+          max-width: 1250px;
+    width: 100%;
+    height: 40vh;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    margin: auto;
+     }
+     .boxes{
+          padding: 0 80px;
+          width: 100%
+     }
+
+     .wrapper-fit{
+      position: relative;
+      height: 85vh;
+     }
+
+     .home-social-list::before {
+    display: block;
+    content: "";
+    width: 2px;
+    height: 42px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: -35px;
+  }
+
+        @media only screen and (max-width: 1920px){
+
+          .box {
+            max-width: 800px;
+          }
+        }
+
+
+   </style>
+
+
+ </head>
+
+ <body id="top">
+
+
+     <section id="home" data-parallax="scroll" data-image-src="images/hero-bg.jpg">
+
+      <div class="overlay"></div>
+      <div class="home-content container">        
+
+            <div class="wrapper-fit">
+            <div class="  box">
+
+           <img src="images/amigoz_Logo_new.svg" class="am_logo"> 
+           <!-- <img src="images/logo2.png " class="am_logo">  -->
+
+           <div class="boxes">
+
+             <div class="col-md-4 box1">
+               <a href="http://www.amigoz.tech/"><img src="images/logo3.png" class="cr_img"></a>
+             </div>
+             <div class="col-md-4 box1"> 
+               <a href="https://www.aguaer.in/" target="_blank"><img src="images/logo4.png" class="ag_img"></a> 
+             </div>      
+             <div class="col-md-4 box1">
+               <a href="http://amigozcreative.com/"><img src="images/logo1.png"></a> 
+             </div>
+
+ 
+         </div>
+
+
+ 
+
+     </div>
+   </div>
+
+   </div>  
+
+
+
+
+   
+   <div class="social">
+     <ul class="home-social-list">
+      <li>
+        <a href="https://m.facebook.com/AmigozCreativesolutions/"><i class="fa fa-facebook-square"></i></a>
+      </li>
+      <li>
+        <a href="https://twitter.com/weamigoz?s=08"><i class="fa fa-twitter"></i></a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/we.amigoz/?igshid=53ihe2ynbl13"><i class="fa fa-instagram"></i></a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/amigoz-creative-solutions-12b66971"><i class="fa fa-linkedin "></i></a>
+      </li>
+      <li>
+        <a href="https://api.whatsapp.com/send?phone=919745152512"><i class=" fa fa-whatsapp"></i></a>
+      </li>
+    </ul>
+  </div>
+
+ 
+
+
+
+
+
+</section>  
+
+
+
+
+
+
+<div id="preloader"> 
+ <div id="loader"></div>
+</div>  
+ 
+      <script src="js/jquery-2.1.3.min.js"></script>
+      <script src="js/plugins.js"></script>
+      <script src="js/main.js"></script>
+
+    </body>
+
+    </html>
